@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyPlan</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_calendario">Calendario</string>
+    <string name="nav_estadisticas">Estadísticas</string>
+    <string name="nav_mas">Más</string>
+</resources>
